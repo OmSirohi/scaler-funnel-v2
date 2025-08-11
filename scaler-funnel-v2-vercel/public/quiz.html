@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Career Fit Quiz – V2</title><link rel="stylesheet" href="assets/style.css"/></head>
+<body><div class="container">
+  <div class="badge">Step 1 of 2</div>
+  <h1 class="h1">Tell us about you</h1>
+  <p class="muted">We’ll score your fit and recommend the best free live class.</p>
+  <form id="quiz" class="card grid">
+    <div class="grid"><label class="h3">Current status</label>
+      <select name="status" class="input" required><option value="">Choose…</option><option>Student</option><option>Working professional</option><option>Career transition</option></select></div>
+    <div class="grid"><label class="h3">Experience with coding</label>
+      <select name="years" class="input" required><option value="">Choose…</option><option>0</option><option>1–2</option><option>3+</option></select></div>
+    <div class="grid"><label class="h3">Track you’re most interested in</label>
+      <select name="track" class="input" required><option value="">Choose…</option><option>Data/AI</option><option>Backend</option><option>Frontend</option></select></div>
+    <div class="grid"><label class="h3">When do you want to start?</label>
+      <select name="urgency" class="input" required><option value="">Choose…</option><option>Immediately</option><option>1–3 months</option><option>Just exploring</option></select></div>
+    <div class="grid"><label class="h3">Preferred time</label>
+      <select name="slot" class="input" required><option value="">Choose…</option><option>Weekday evenings</option><option>Weekends</option><option>Flexible</option></select></div>
+    <div class="grid"><label class="h3">Email (for confirmation)</label><input name="email" type="email" class="input" placeholder="you@example.com" required/></div>
+    <button class="btn" type="submit">See my recommendation →</button>
+  </form>
+
+  <div id="result" style="display:none;margin-top:18px">
+    <div class="card grid">
+      <div>
+        <div class="badge">Step 2 of 2</div>
+        <h2 class="h2" id="recTitle">Recommended class</h2>
+        <p class="muted" id="recBody"></p>
+        <div class="chips" id="recChips"></div>
+        <div style="margin-top:12px">
+          <a id="joinBtn" class="btn" href="https://www.scaler.com/event/roadmap-to-data-engineering-6a/" target="_blank">Book the free live class</a>
+          <a id="emailBtn" class="btn secondary" href="#">Generate follow‑up email</a>
+        </div>
+      </div>
+      <div class="card"><div class="h3">Lead Score</div><div class="h1" id="leadScore">B</div><p class="muted small">Score from backend API.</p></div>
+    </div>
+  </div>
+</div>
+<footer>© Prototype for Scaler APM Intern</footer>
+<script src="js/quiz.js"></script></body></html>

@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Scaler Funnel V2</title><link rel="stylesheet" href="assets/style.css"/></head>
+<body>
+<div class="container">
+  <div class="hero">
+    <div style="flex:1 1 420px">
+      <div class="badge">V2 • Backend‑powered</div>
+      <h1 class="h1">Find your best next step in tech—<span id="dynHeadline">fast.</span></h1>
+      <p class="muted" id="dynSub">Answer 5 quick questions and get a tailored <b>free live class</b> recommendation plus next actions.</p>
+      <div class="chips"><span class="badge">Lead scoring API</span><span class="badge">Email draft API</span><span class="badge">CSV export</span></div>
+      <div style="margin:14px 0 18px">
+        <a class="btn" href="quiz.html">Start the 2‑min Career Fit Quiz →</a>
+        <a class="btn ghost" href="admin.html">Open Lead Log</a>
+      </div>
+      <div class="card grid">
+        <div class="h3">Personalize this page</div>
+        <div class="grid" style="grid-template-columns:1fr 1fr">
+          <input id="goal" class="input" placeholder="Your goal (e.g., become a Data Engineer)"/>
+          <select id="exp" class="input"><option>Experience</option><option>Student</option><option>0–1 yrs</option><option>1–3 yrs</option><option>3+ yrs</option></select>
+        </div>
+        <button class="btn secondary" id="genCopy">Regenerate landing copy</button>
+        <p class="small">This page is served by the Node server. APIs under <code>/api/*</code>.</p>
+      </div>
+    </div>
+    <img src="https://images.unsplash.com/photo-1518779578993-ec3579fee39f?q=80&w=1200&auto=format&fit=crop" alt="AI abstract"/>
+  </div>
+</div>
+<footer>© Prototype for Scaler APM Intern</footer>
+<script src="js/app.js"></script>
+</body></html>

@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Lead Log – V2</title><link rel="stylesheet" href="assets/style.css"/></head>
+<body><div class="container">
+  <div class="badge">Internal</div>
+  <h1 class="h1">Lead Log</h1>
+  <div class="card">
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px">
+      <select id="filter" class="input" style="max-width:220px"><option value="">Filter by score</option><option>A</option><option>B</option><option>C</option><option>D</option></select>
+      <a class="btn" href="/api/leads/export">Export CSV</a>
+      <button class="btn secondary" id="clear">Clear all</button>
+    </div>
+    <table class="table" id="tbl"><thead><tr><th>Email</th><th>Status</th><th>Years</th><th>Track</th><th>Urgency</th><th>Slot</th><th>Score</th><th>Created</th></tr></thead><tbody></tbody></table>
+    <p class="small">On Vercel demo, storage is ephemeral. For persistence, connect MongoDB Atlas.</p>
+  </div>
+</div>
+<footer>© Prototype for Scaler APM Intern</footer>
+<script src="js/admin.js"></script></body></html>

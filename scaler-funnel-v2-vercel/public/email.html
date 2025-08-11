@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Email Draft – V2</title><link rel="stylesheet" href="assets/style.css"/></head>
+<body><div class="container">
+  <div class="badge">Follow‑up</div>
+  <h1 class="h1">Personalized email draft</h1>
+  <div class="card grid">
+    <div class="grid"><label class="h3">Recipient</label><input id="to" class="input" placeholder="you@example.com"/></div>
+    <div class="grid"><label class="h3">Subject</label><input id="subj" class="input"/></div>
+    <div class="grid"><label class="h3">Body</label><textarea id="body" class="input" rows="12"></textarea></div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap">
+      <button class="btn" id="copy">Copy to clipboard</button>
+      <a class="btn secondary" href="index.html">Back to landing</a>
+    </div>
+    <p class="small">This draft is generated via <code>/api/email/draft</code>. Paste into Gmail / Mailchimp.</p>
+  </div>
+</div>
+<footer>© Prototype for Scaler APM Intern</footer>
+<script src="js/email.js"></script></body></html>
